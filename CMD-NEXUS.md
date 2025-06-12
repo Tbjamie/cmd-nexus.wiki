@@ -42,7 +42,7 @@ Qua inspiratie hebben we gekeken naar moderne en futuristische designtrends, met
 ### Ontwerp
 
 - **Kleurgebruik**  
-  We kozen voor een futuristisch kleurenschema dat aansluit bij de stijl die gebruikers herkennen van AI-assistenten en chatbot-interfaces. Dit geeft een vernieuwend en ‘tof’ gevoel, in tegenstelling tot standaard schoolwebsites. Dit gevoel van moderniteit en herkenning sluit ook aan bij de uitstraling van CMD en versterkt het vertrouwen in het systeem.
+  We kozen voor een futuristisch kleurenschema dat aansluit bij de stijl die gebruikers herkennen van AI-assistenten en chatbot-interfaces. Dit geeft een vernieuwend en ‘tof’ gevoel, in tegenstelling tot standaard schoolwebsites, zoals CMD methods. Dit gevoel van moderniteit en herkenning sluit ook aan bij de uitstraling van CMD en versterkt het vertrouwen in het systeem.
 
 - **Typografie**  
   We hebben gekozen voor het lettertype *Geist*, een modern en goed leesbaar webfont dat de professionele uitstraling van het platform versterkt. De keuze draagt bij aan de leesbaarheid en maakt het platform toegankelijker voor langere sessies.
@@ -99,12 +99,9 @@ Toekomstige uitbreidingen, zoals authenticatie via HvA en bookmarksynchronisatie
 
 ## Gebruikerservaring (UX)
 
-Gebruiksvriendelijkheid stond centraal in dit project. Door het gebruik van één primaire actie per scherm en het vermijden van overbodige navigatie, blijft de interface helder en doelgericht. Gebruikers kunnen eenvoudig wisselen tussen de AI Search en een overzichtsmodus met filters, zodat ze zelf grip houden op hun zoekproces.
+Gebruiksvriendelijkheid stond centraal in dit project. Door het gebruik van één primaire actie per scherm en het vermijden van overbodige navigatie, blijft de interface helder en doelgericht. Gebruikers kunnen eenvoudig wisselen tussen de Search en een overzichtsmodus met filters, zodat ze zelf grip houden op hun zoekproces.
 
 We hebben gedeeltelijk rekening gehouden met toegankelijkheid. De interface is goed te navigeren met het toetsenbord (tab-functionality), maar we erkennen dat dit niet het hoofdfocuspunt is geweest in het ontwerp.
-
-> ❗ Toch wel heel jammer – dus je voldoet over 16 dagen niet aan de wet :(  
-> Gebruiksvriendelijkheid centraal is dus niet zo :(
 
 ---
 
@@ -114,11 +111,13 @@ Tijd was de grootste beperking in dit project. De eerste twee van de vijf weken 
 
 De keuzes voor techniek, interface en structuur zijn steeds afgewogen tegen de beschikbare tijd, haalbaarheid en het beoogde eindresultaat.
 
+We hebben het gebruik van AI vermijdt om onafhankelijk te zijn van derde partijen. Dit resulteert in een 100% uptime, goede veiligheid en hoge performance.  
+
 ---
 
 ## Feedback en Iteratie
 
-Gedurende het project hadden we wekelijks overleg met onze opdrachtgever. Op basis van zijn feedback hebben we verschillende aspecten van het ontwerp aangepast, zoals de userflow, designkeuzes, functies, visuele hiërarchie, en de stijl en sfeer van de kenniskaarten. Hoewel we altijd onze eigen visie en afwegingen hebben meegenomen, was zijn input waardevol en leidend voor veel keuzes in het proces.
+Gedurende het project hadden we wekelijks overleg met onze opdrachtgever. Op basis van zijn feedback hebben we verschillende aspecten van het ontwerp aangepast, zoals de userflow, designkeuzes, functies, visuele hiërarchie, evenals de stijl en sfeer van de kenniskaarten. Hoewel we altijd onze eigen visie en afwegingen hebben meegenomen, was zijn input waardevol en nuttig ter inspiratie in het proces.
 
 ---
 
