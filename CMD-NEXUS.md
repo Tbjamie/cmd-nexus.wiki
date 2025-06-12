@@ -14,7 +14,7 @@
 - Oplossen van het probleem van overload aan onjuiste info  
 - Opslaan van kennis en makkelijk terugvinden  
 - Plek voor docenten om kennis toe te voegen voor studenten  
-- Inzicht in vakkenstructuren en verspreidde kennis  
+- Inzicht in vakkenstructuren en verspreidde kennis binnen CMD
 
 ---
 
