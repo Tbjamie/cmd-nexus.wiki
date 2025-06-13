@@ -72,8 +72,9 @@ De kaarten zijn ontworpen als verzamelkaarten, maar dan met een duidelijke funct
 - Via tags en filters kunnen kaarten worden gegroepeerd en teruggevonden.  
 - Het platform biedt twee hoofdingangen: AI-zoekfunctie en handmatig bladeren via overzichtspagina’s.
 
-> 🖼️ _Plaats hier een screenshot van de detailpagina van een kenniskaart_  
-> 🖼️ _Plaats hier een screenshot van de overzichtspagina met filters_
+<img width="1440" alt="Screenshot 2025-06-13 at 10 14 12" src="https://github.com/user-attachments/assets/8728bf4f-6ee0-49ac-af42-d77fc4f28bf1" />
+
+<img width="1439" alt="Screenshot 2025-06-13 at 10 14 29" src="https://github.com/user-attachments/assets/a78969da-283f-47de-8aa6-5634adf3a911" />
 
 ---
 
