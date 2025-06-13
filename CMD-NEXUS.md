@@ -63,7 +63,7 @@ Het platform werkt als een digitale kennisverkenner. Gebruikers stellen vragen i
 
 De kaarten zijn ontworpen als verzamelkaarten, maar dan met een duidelijke functionele insteek. Ze helpen studenten om complexe informatie snel te begrijpen en zijn visueel aantrekkelijk vormgegeven om het leerproces te stimuleren.
 
-> 🖼️ _Plaats hier een screenshot van de homepage of conversational interface_
+<img width="1440" alt="Screenshot 2025-06-13 at 10 13 34" src="https://github.com/user-attachments/assets/7241e73d-4fbf-4e44-aad8-080bd8914aa5" />
 
 ### Details
 
